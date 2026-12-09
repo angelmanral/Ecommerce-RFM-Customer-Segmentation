@@ -1,0 +1,4 @@
+Algorithm,Clusters,Silhouette Score,Davies-Bouldin Index
+K-Means,4,0.3365,1.0133
+Hierarchical,4,0.246,1.1758
+K-Medoids,4,0.3085,1.0355
